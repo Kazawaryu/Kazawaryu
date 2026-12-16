@@ -1,4 +1,4 @@
-<img align="right" height="185" src="https://stats.tosh1ki.de/api?show_bg=1&username=Kazawaryu&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff" alt="Zexuan's GitHub stats" />
+<img align="right" height="185" src="https://kazawaryu-readme-stats.vercel.app/api?show_bg=1&username=Kazawaryu&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff" alt="Zexuan's GitHub stats" />
 
 ### Hi, I'm Zexuan 👋
 
