@@ -4,7 +4,7 @@
 
 Ph.D. student at UGA, [MSC Lab](https://yunlishao.github.io/)
 
-- 🔭 Autonomous driving & smart intersections
+- 🔭 Autonomous driving & world model for control
 - 🌐 [kazawaryu.github.io](https://kazawaryu.github.io)
 
 [![Visitor](https://komarev.com/ghpvc/?username=Kazawaryu&style=flat-square&color=brightgreen&label=Visitors)](https://github.com/Kazawaryu)
